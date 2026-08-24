@@ -229,7 +229,7 @@ namespace Calculator
             this.button15.Name = "button15";
             this.button15.Size = new System.Drawing.Size(83, 78);
             this.button15.TabIndex = 17;
-            this.button15.Text = "x";
+            this.button15.Text = "*";
             this.button15.UseVisualStyleBackColor = true;
             this.button15.Click += new System.EventHandler(this.button15_Click);
             // 
